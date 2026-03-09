@@ -1,6 +1,6 @@
-"""Module execution entrypoint."""
+"""Compatibility module execution entrypoint."""
 
-from youtube_cli.cli import main
+from yt_agent.cli import main
 
 if __name__ == "__main__":
     main()
