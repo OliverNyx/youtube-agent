@@ -27,13 +27,14 @@ dependencies = [
   "textual>=2.1.2",
   "typer>=0.16.0",
 ]
+authors = [{ name = "olivernyx" }]
 
 [project.urls]
-Homepage = "https://github.com/jvogan/yt-agent"
-Repository = "https://github.com/jvogan/yt-agent"
-Issues = "https://github.com/jvogan/yt-agent/issues"
-Documentation = "https://github.com/jvogan/yt-agent/tree/main/docs"
-Changelog = "https://github.com/jvogan/yt-agent/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/OliverNyx/youtube-agent"
+Repository = "https://github.com/OliverNyx/youtube-agent"
+Issues = "https://github.com/OliverNyx/youtube-agent/issues"
+Documentation = "https://github.com/OliverNyx/youtube-agent/tree/main/docs"
+Changelog = "https://github.com/OliverNyx/youtube-agent/blob/main/CHANGELOG.md"
 
 [project.scripts]
 yt-agent = "yt_agent.cli:main"
