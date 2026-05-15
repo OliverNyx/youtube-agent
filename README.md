@@ -16,18 +16,18 @@ Install `yt-dlp` first. That is the only required runtime for basic search and d
 ```bash
 # macOS
 brew install yt-dlp
-uv tool install git+https://github.com/jvogan/yt-agent
+uv tool install git+https://github.com/OliverNyx/youtube-agent
 yt-agent doctor
 ```
 
 ```bash
 # Linux
 python3 -m pip install -U yt-dlp
-uv tool install git+https://github.com/jvogan/yt-agent
+uv tool install git+https://github.com/OliverNyx/youtube-agent
 yt-agent doctor
 ```
 
-If you prefer `pipx`, use `pipx install git+https://github.com/jvogan/yt-agent` instead.
+If you prefer `pipx`, use `pipx install git+https://github.com/OliverNyx/youtube-agent` instead.
 
 Optional follow-on tools:
 

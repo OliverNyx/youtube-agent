@@ -22,7 +22,7 @@ brew install yt-dlp              # macOS
 # python3 -m pip install -U yt-dlp  # Linux
 
 # 2. Install yt-agent
-uv tool install git+https://github.com/jvogan/yt-agent
+uv tool install git+https://github.com/OliverNyx/youtube-agent
 
 # 3. Verify
 yt-agent doctor --output json

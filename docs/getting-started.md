@@ -52,22 +52,22 @@ sudo apt-get install -y ffmpeg fzf
 ### With [`uv`](https://docs.astral.sh/uv/) (recommended)
 
 ```bash
-uv tool install git+https://github.com/jvogan/yt-agent
+uv tool install git+https://github.com/OliverNyx/youtube-agent
 yt-agent doctor
 ```
 
 ### With `pipx`
 
 ```bash
-pipx install git+https://github.com/jvogan/yt-agent
+pipx install git+https://github.com/OliverNyx/youtube-agent
 yt-agent doctor
 ```
 
 ### From source
 
 ```bash
-git clone https://github.com/jvogan/yt-agent
-cd yt-agent
+git clone https://github.com/OliverNyx/youtube-agent
+cd youtube-agent
 uv sync --dev
 uv run yt-agent doctor
 ```
